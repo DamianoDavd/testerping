@@ -1,6 +1,6 @@
 {
   "files": {
-    "main.css": "/testerping/static/css/main.005e68f7.css",
+    "main.css": "/testerping/static/css/main.31708295.css",
     "main.js": "/testerping/static/js/main.84d91b7a.js",
     "static/media/home.png": "/testerping/static/media/home.82366c0fbf4c6c0268b5.png",
     "static/media/akaya-telivigala-all-400-normal.woff": "/testerping/static/media/akaya-telivigala-all-400-normal.78fd8cb2a221beeb77ce.woff",
@@ -22,11 +22,11 @@
     "static/media/sora-latin-ext-400-normal.woff2": "/testerping/static/media/sora-latin-ext-400-normal.256bd69d954f04ef5548.woff2",
     "static/media/Arrow.svg": "/testerping/static/media/Arrow.94ea34e744b92c5dad541e35d3a63dab.svg",
     "index.html": "/testerping/index.html",
-    "main.005e68f7.css.map": "/testerping/static/css/main.005e68f7.css.map",
+    "main.31708295.css.map": "/testerping/static/css/main.31708295.css.map",
     "main.84d91b7a.js.map": "/testerping/static/js/main.84d91b7a.js.map"
   },
   "entrypoints": [
-    "static/css/main.005e68f7.css",
+    "static/css/main.31708295.css",
     "static/js/main.84d91b7a.js"
   ]
 }
